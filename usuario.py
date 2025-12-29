@@ -13,3 +13,5 @@ class Usuario:
 
     def cerrar_sesion(self):
         print("Cerrando sesion")
+
+usuario_jose = Usuario("alfonso", "alfonso@gmail.com", "123456")
